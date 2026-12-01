@@ -17,10 +17,10 @@ Feel free to contribute any needed patches.
 
 Up to the following revisions automated checks being performed
 
-* openembedded-core: 7412d08ab2ee94354a93f3765b94479d84c6b034
+* openembedded-core: 4b4fc6d149e030f8d2d60f6a4e44a44d56cb8082
 * meta-yocto: 6ee74fbbe3a36dabb7f8f85ee10691eaf8aa3252
-* bitbake: 0861e6e5ba87923b9c20e2878c3920b969e3f556
-* meta-openembedded: e90cdc7fcbe3b874588188216cff03207a74f7be
+* bitbake: cb9e4d26cbb11fcf0c063366e3e3cba4fd642588
+* meta-openembedded: 68dc7cc37096b385941a6ead96212c5bb09aa367
 
 ## Support
 
