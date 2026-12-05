@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "fc85ed74d2c267aa1aa572d84ac49dbb"
-SRC_URI[sha256sum] = "609ffdd7fdd8f0295f60393d349431d50f8b23b8641052235eca588976f69080"
+SRC_URI[md5sum] = "c53672a2f93072ed07d9f77b1d0ba3ed"
+SRC_URI[sha256sum] = "12733f660967c7a8a81f4b65f3fa64b780ad561a34e00d5e9fd3270b59e35524"
 
 GEM_NAME = "aws-sdk-cognitoidentity"
 
