@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "7eb911a7a208b686dc4445f55359ff77"
-SRC_URI[sha256sum] = "dcaba4387a58b4202bad6261262188eea7070bdc706c49a3cb8809c1221fbc90"
+SRC_URI[md5sum] = "e055ef29ff517af1fc49e8c9b3975707"
+SRC_URI[sha256sum] = "5dbacbe56376d313db71710ad86ffc433411594eca9196ef884f14aa55882f45"
 
 GEM_NAME = "aws-sdk-accessanalyzer"
 
