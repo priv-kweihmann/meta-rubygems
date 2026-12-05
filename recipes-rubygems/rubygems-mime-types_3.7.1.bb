@@ -4,7 +4,7 @@ DESCRIPTION = "The mime-types library provides a library and registry for inform
 HOMEPAGE = "https://github.com/mime-types/ruby-mime-types/"
 
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENCE.md;md5=a912a41e2b40daec7c7f8529fabeed22"
+LIC_FILES_CHKSUM = "file://LICENCE.md;md5=33dedd32a87978d959ea294623cfd6fc"
 
 EXTRA_DEPENDS:append = " "
 EXTRA_RDEPENDS:append = " "
@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "0c46cdaea5780d783cd5059f3f0ebf14"
-SRC_URI[sha256sum] = "dcebf61c246f08e15a4de34e386ebe8233791e868564a470c3fe77c00eed5e56"
+SRC_URI[md5sum] = "d8f1c2199ec8f69cb5eb395435ed62f6"
+SRC_URI[sha256sum] = "9b985a987dc09f3ff2c6ad9ca61a8f4eea7b75ff33c55c101ae7251198590064"
 
 GEM_NAME = "mime-types"
 
