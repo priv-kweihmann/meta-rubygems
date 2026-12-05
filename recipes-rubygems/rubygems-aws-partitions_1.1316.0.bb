@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "af29a124237499858117b7e04bf1b07b"
-SRC_URI[sha256sum] = "0847fdfb5063e37a8f06dbe99a3a14fc09a84f3c2aa65b3d2b913de075edc1fa"
+SRC_URI[md5sum] = "957e2095b71d2c0cd7296eb309b1dfc6"
+SRC_URI[sha256sum] = "93313e142d436c8f07c2962fb52acc2bcc02e7d090657a1ef60899c55252fb11"
 
 GEM_NAME = "aws-partitions"
 
