@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "4f7b2b380aa03cd01f1e912922501860"
-SRC_URI[sha256sum] = "8b6c5c0834f77f53b86d486cc761c99d60df807a8264267ea52fca0da660bb1e"
+SRC_URI[md5sum] = "cf295e3c0c72e47663e83df9ab8f9790"
+SRC_URI[sha256sum] = "e209b7fc987347ece48aec8ef724f6281ae8d3c540bf018f2cfb84923339f576"
 
 GEM_NAME = "websocket-driver"
 
