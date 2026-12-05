@@ -21,8 +21,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "ecc1657f6c3878ebfaf7fda1d3884169"
-SRC_URI[sha256sum] = "75d81e82150b4407176790d917a19026d6380e08bc1a37707965007664313f82"
+SRC_URI[md5sum] = "429b16edf8a3f9f70375976f121b146f"
+SRC_URI[sha256sum] = "c5b546ae7de156e32d6bc7830505c4fa7ccdad11c65ecf078d617f6c30f047b9"
 
 GEM_NAME = "googleauth"
 
