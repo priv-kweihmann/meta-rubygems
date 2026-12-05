@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "0aaeceee57c9c5a19a562afc3bb4e27f"
-SRC_URI[sha256sum] = "8c974d9c11ae07b0a3b6d26efea8407269b02e4138118fbe3ef0d2ec9724d1d2"
+SRC_URI[md5sum] = "fb31750fd326d15abca62ed567d501f0"
+SRC_URI[sha256sum] = "d7d8f5a3d7f044fcd29a61b41f58aa44ab127ab357e572dace54ea4ea6a2f1c3"
 
 GEM_NAME = "yajl-ruby"
 
@@ -20,7 +20,6 @@ inherit rubygems
 inherit rubygentest
 inherit pkgconfig
 
-# The vendored library is causing some rpath issues
 INSANE_SKIP:${PN} += "rpaths"
 
 BBCLASSEXTEND = "native"
