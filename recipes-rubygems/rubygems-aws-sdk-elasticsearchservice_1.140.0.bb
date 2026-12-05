@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "4290de719efc554fdff4bb88a71d74b2"
-SRC_URI[sha256sum] = "5bbe9f2729de64f325a0f9a3a752414a9eb45d0d2feb48f9046daa86ffe16596"
+SRC_URI[md5sum] = "31f217934972c065eb034e6980d5d6b1"
+SRC_URI[sha256sum] = "8372238133e31c613ba611e2b9aaf52731b10f72712b21b9d60fca428290fc83"
 
 GEM_NAME = "aws-sdk-elasticsearchservice"
 
