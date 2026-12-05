@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "c04d86b0359e05a03c0e0db57dba6000"
-SRC_URI[sha256sum] = "da5735d0280bba96e9a91041bb14aee435ccad5c17b0fa519249ae543d9aa3a5"
+SRC_URI[md5sum] = "ec871b4e0a0fb7a3549cc31b0f170255"
+SRC_URI[sha256sum] = "b8c832e193e7e1c70a05d1c7154702499982d383c510c89d53127be468bba4f7"
 
 GEM_NAME = "tilt"
 
