@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "b2728b5aa06aa86cafddc0fa0456b8fb"
-SRC_URI[sha256sum] = "42179a05cb3080a9ce4baedbe6a01980529b6c7a8c6170614ce083bbc104bb1d"
+SRC_URI[md5sum] = "10c8c78ae68a796a87ff418072e7dd04"
+SRC_URI[sha256sum] = "8f5fadd05f40822acac9adc6ed2b7554a38c71497ca3f8ae57da0829ac811333"
 
 GEM_NAME = "aws-sdk-secretsmanager"
 
