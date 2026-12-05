@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "3c31e0cd44c89e56ca5241162b2e7d24"
-SRC_URI[sha256sum] = "27888c70267b3b0113410e8956b5feb3cf813b2bd9096c0c181549cf2addc43d"
+SRC_URI[md5sum] = "af0da585714b6cd8acde5298a67fa421"
+SRC_URI[sha256sum] = "cc95931bd94221af3422974d3a78be009b957fad3c48510fcb2e5488b5e762dc"
 
 GEM_NAME = "aws-sdk-cloudtrail"
 
