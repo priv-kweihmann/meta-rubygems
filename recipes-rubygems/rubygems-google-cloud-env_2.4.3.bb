@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "c43dc62ed416b0ed82d1b89ae271616b"
-SRC_URI[sha256sum] = "987cc58afc50ce2903128ab4dcd442159be4457246b8137e41d49d5c3fc590dd"
+SRC_URI[md5sum] = "93926513dc5d052bbacab8db83aaca17"
+SRC_URI[sha256sum] = "e135d0701a6c9b8622e966a2ac98c55907819ef7be5196aa192e1836bf2d699a"
 
 GEM_NAME = "google-cloud-env"
 
