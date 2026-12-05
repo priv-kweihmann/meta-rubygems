@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "bd9c1d566f8f6e14d73150fb5f6363a9"
-SRC_URI[sha256sum] = "a16bad02b97318a65790fbbb22b8cf7622c6b466e437d6ff332a998f6bb53198"
+SRC_URI[md5sum] = "0a2bbb9399ea3f19c2bdc243d28ae99b"
+SRC_URI[sha256sum] = "ccaaf93007a2d52930ad795693ea682603b0e663f5b2f9ff1916f974ba568e0b"
 
 GEM_NAME = "aws-sdk-eventbridge"
 
