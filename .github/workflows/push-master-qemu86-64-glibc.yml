@@ -43,28 +43,28 @@ jobs:
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@2.0
         with:
           repo: https://github.com/openembedded/openembedded-core.git
-          ref: 7412d08ab2ee94354a93f3765b94479d84c6b034
+          ref: 6964d42bb14e3a097d6071e4a6eae4ab7be88e75
           branch: none
           add-layer: "0"
       - name: checkout (bitbake)
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@2.0
         with:
           repo: https://github.com/openembedded/bitbake.git
-          ref: 0861e6e5ba87923b9c20e2878c3920b969e3f556
+          ref: 8f0e4b34560d759b36c2c15e69d4058e07283743
           branch: none
           add-layer: "0"
       - name: checkout (meta-yocto)
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@2.0
         with:
           repo: https://git.yoctoproject.org/meta-yocto.git
-          ref: 6ee74fbbe3a36dabb7f8f85ee10691eaf8aa3252
+          ref: b7d7bec28cbfd0de0ab3563480d2b625d21db65b
           branch: none
           add-layer: "0"
       - name: checkout (meta-openembedded)
         uses: priv-kweihmann/meta-sca-ci-utils/addlayer@2.0
         with:
           repo: https://github.com/openembedded/meta-openembedded.git
-          ref: e90cdc7fcbe3b874588188216cff03207a74f7be
+          ref: 5b384f451619c842d8028debc4e1fad432bfa746
           branch: none
           add-layer: "0"
       - name: checkout (meta-rubygems)
