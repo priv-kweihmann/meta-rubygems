@@ -4,13 +4,9 @@ DESCRIPTION = "Flog reports the most tortured code in an easy to read painreport
 HOMEPAGE = "http://ruby.sadi.st/"
 
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "\
-    file://README.rdoc;beginline=42;endline=65;md5=5db85eba7780ac1765a03fe0e5ec1657 \
-"
+LIC_FILES_CHKSUM = "file://README.rdoc;beginline=49;endline=72;md5=fdf134d0483f24f5be277c5b840adbe8"
 
-EXTRA_DEPENDS:append = " \
-    rubygems-gauntlet \
-"
+EXTRA_DEPENDS:append = " "
 EXTRA_RDEPENDS:append = " "
 
 DEPENDS:class-native += "\
@@ -21,19 +17,14 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "adec73ec7977ea18b22f271ddc17b38e"
-SRC_URI[sha256sum] = "12cc054fab7a2cbd2a906514397c4d7788954d530564782d6f14939dc2dfbcbb"
+SRC_URI[md5sum] = "296c001092cccfaadf0af2ad8f5b95de"
+SRC_URI[sha256sum] = "2343b36f8cbd7bf0c1236a5669eb9a38e2ea8f92f5a02bfd79585be5c55a1a40"
 
 GEM_NAME = "flog"
 
 inherit rubygems
 inherit rubygentest
 inherit pkgconfig
-
-do_install:append() {
-    # some scripts point to wrong ruby intepreter, propably hardcoded
-    find ${D} -type f -exec sed -i "s#/usr/local/bin/ruby#${bindir}/ruby#g" {} \;
-}
 
 RDEPENDS:${PN}:class-target += "\
     rubygems-path-expander \
