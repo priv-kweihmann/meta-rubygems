@@ -13,7 +13,7 @@ Following items needs to be installed on your host
 * add `RUBYGEMS_AUTOGEN_TESTS = "1"` to your local.conf
 * generate the recipe by running `ruby-gen <path to meta-rubygems>/recipes-rubygems <gemname>`
 * build the recipes `bitbake ruby-<gemname> ruby-<gemname>-native`
-* add the new recipes to `packagegroups-rubygems/packagegroup-rubygems.bb`
+* add the new recipes to `recipes-packagegroups/packagegroup-rubygems.bb`
 
 ### Adding gems for a different version of ruby
 

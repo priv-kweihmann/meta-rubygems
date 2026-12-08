@@ -5,7 +5,7 @@ RUBYGEMS_AUTOGEN_TESTS ??= "0"
 
 def rubygem_load_template(d, name):
     try:
-        with open(d.expand("${RUBYGEMS_LAYERDIR}/files/%s" % name), "r") as i:
+        with open(d.expand("${LAYERDIR_rubygems}/files/%s" % name), "r") as i:
             return i.read()
     except Exception:
         return ""
@@ -45,7 +45,7 @@ python do_rubygems_gen_test() {
         pn=sanitize_name(d.getVar("BPN")),
         gemname=d.getVar("GEM_NAME")))
 
-    with open(d.expand("${RUBYGEMS_LAYERDIR}/lib/oeqa/runtime/cases/rubygems_%s.py" % sanitize_name(d.getVar("BPN"))), "w") as o:
+    with open(d.expand("${LAYERDIR_rubygems}/lib/oeqa/runtime/cases/rubygems_%s.py" % sanitize_name(d.getVar("BPN"))), "w") as o:
         o.write(_tpl_class.format(
                     pn=sanitize_name(d.getVar("BPN")),
                     tests="\n\n".join(sorted(__tests))))
@@ -53,7 +53,7 @@ python do_rubygems_gen_test() {
 }
 
 do_rubygems_gen_test[doc] = "generate automatic test cases for rubygems"
-do_rubygems_gen_test[vardepsexclude] += "RUBYGEMS_LAYERDIR"
+do_rubygems_gen_test[vardepsexclude] += "LAYERDIR_rubygems"
 addtask do_rubygems_gen_test after do_package before do_package_qa
 
 python() {

@@ -8,7 +8,7 @@ LICENSE = "MIT"
 def rubygems_get_ruby_testcases(d):
     import glob
     res = set()
-    for x in glob.glob(os.path.join(d.getVar("RUBYGEMS_LAYERDIR"), "lib/oeqa/runtime/cases", "rubygems_*.py")):
+    for x in glob.glob(os.path.join(d.getVar("LAYERDIR_rubygems"), "lib/oeqa/runtime/cases", "rubygems_*.py")):
         _file, _ext = os.path.splitext(x)
         res.add(os.path.basename(_file))
     return " ".join(res)
