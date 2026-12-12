@@ -17,8 +17,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "c0f6695d944460ce0d7c62991369a1bc"
-SRC_URI[sha256sum] = "8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f"
+SRC_URI[md5sum] = "54514a2a54a3633fafd9da562bee4376"
+SRC_URI[sha256sum] = "61129eff2d33a61d95d659de0abc553f53a9b9cca876495498a8b1ed711666a6"
 
 GEM_NAME = "faraday"
 
