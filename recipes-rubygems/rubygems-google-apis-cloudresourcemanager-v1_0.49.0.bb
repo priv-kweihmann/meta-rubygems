@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "744dc3589fcc6d51f5016b893e346799"
-SRC_URI[sha256sum] = "26fed7fea8925b1d6b10d8b4cb3e1bc78e1580df0de0b32fb492b414c60b85db"
+SRC_URI[md5sum] = "b905f4b72ffc73222b94c8e8685f7dd4"
+SRC_URI[sha256sum] = "14faf48d9b8bf446122ed9c263db5e026832e737a3478ec0c37ffb60e8020c0d"
 
 GEM_NAME = "google-apis-cloudresourcemanager_v1"
 
