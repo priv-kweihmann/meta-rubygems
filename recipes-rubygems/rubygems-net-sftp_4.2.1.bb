@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "64118dac4fb9cb0cfead8b007376346c"
-SRC_URI[sha256sum] = "e0499eee81bd098cb84e735c597e8fb04f5638b727b67211b2b747354567b77a"
+SRC_URI[md5sum] = "e661ab06a5e09980a9061ed7f2c44a2c"
+SRC_URI[sha256sum] = "6336d9ab10420b231cd698c7bc968173630a36982aef1fb11715952874e8b0b2"
 
 GEM_NAME = "net-sftp"
 
