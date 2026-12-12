@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "fe229b8dd348ac6c48ecc5ee076999e0"
-SRC_URI[sha256sum] = "9b1ee37b5da942811dc584d8bb2dfd0efca0a72c44be30bf8282c34955902855"
+SRC_URI[md5sum] = "a96dced89b99045277461c6792c146b1"
+SRC_URI[sha256sum] = "5da92c42b3846ba34185dc70c78d3be5396d2d62f59521b59674e65a1c33af1f"
 
 GEM_NAME = "yard"
 
