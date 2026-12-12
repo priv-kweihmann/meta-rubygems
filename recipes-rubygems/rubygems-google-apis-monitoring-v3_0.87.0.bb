@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "9b3e890f18530143d1dde260982a032d"
-SRC_URI[sha256sum] = "99023ed3b68409bc860229165b0b09b17595fd33414e123f33307c9634ea8f52"
+SRC_URI[md5sum] = "8197962e0395dc72894370d52c8c2736"
+SRC_URI[sha256sum] = "4168eef2a8cd4677cb3754c850d209b1fc6fadbeab739953dabb27763705c581"
 
 GEM_NAME = "google-apis-monitoring_v3"
 
