@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "dfee21a58ed19f9f550befe7df553856"
-SRC_URI[sha256sum] = "eb9b9ca3bde54609dc18decfbd2a02c763951c9159a6b9f5ba1ea6ab16f50265"
+SRC_URI[md5sum] = "365ac54bcc5ced91d137423377d238d4"
+SRC_URI[sha256sum] = "702fda91af2b43c40fe3fabc83b60459878b04232c66447a633281059bcc1ef9"
 
 GEM_NAME = "google-apis-cloudkms_v1"
 
