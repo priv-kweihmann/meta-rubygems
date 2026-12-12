@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "61a4f64c7f081c01b5f19e9f6dfa3607"
-SRC_URI[sha256sum] = "181cc7ae5fe9b289b6611f0223ee8c5cd361175238fd602a2cd48c8b81c30742"
+SRC_URI[md5sum] = "eab41eaf32ecb8367ef1630500463489"
+SRC_URI[sha256sum] = "0296af0a670ad134c6bed6b7c764a1ef8fc145ee3640328c1f7ecbece5dc1449"
 
 GEM_NAME = "retriable"
 
