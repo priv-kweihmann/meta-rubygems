@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "cb6fd83c096f3e4ac47402ddc429bd18"
-SRC_URI[sha256sum] = "3d38fe417b6885995f35f7f4cfd908ac508b1360566a984bd95027104083debc"
+SRC_URI[md5sum] = "25f28901dd8897eaabcaba4f1a0c42ef"
+SRC_URI[sha256sum] = "088839af8b20bb2a58382a3d842b287c954b80546ca14d66c72454b211ccc09c"
 
 GEM_NAME = "google-apis-storage_v1"
 
