@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "a9e4eda80b1d29d56ae4171e088ac9cf"
-SRC_URI[sha256sum] = "0b6724b8f3fef3961acc09489b175698ce0b7fd22c9cc5aa559d280cc6b65649"
+SRC_URI[md5sum] = "2457539f9a9e38d4492d708e9b6063d3"
+SRC_URI[sha256sum] = "2cb12ed1740f3c4a8047ded55aa01772532d6d5d09724f2797fbd50ad568596d"
 
 GEM_NAME = "hashdiff"
 
