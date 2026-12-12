@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "28af3b6b5e32f3ab6c008a83ff3c5fce"
-SRC_URI[sha256sum] = "6a158cab8fe3249142efc22036f4389856cbe01d3a81c3ece5558c7c19333ea3"
+SRC_URI[md5sum] = "a73f0662f453e6fdcabeeef95e618c4e"
+SRC_URI[sha256sum] = "8ce340bf50c05932e915876dde8939c901652b5d95132b7fa5599ff90b7cb37a"
 
 GEM_NAME = "aws-sdk-athena"
 
