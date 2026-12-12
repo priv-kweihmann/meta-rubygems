@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "d6595541e332148e1d41244a6c03ebc4"
-SRC_URI[sha256sum] = "e1020c2b2ee58c7a4d3bfdc7a331537bd27a783353748bff0bf27c6ac0c17065"
+SRC_URI[md5sum] = "634c67fd3b2cad4ad7e1595f2d471b26"
+SRC_URI[sha256sum] = "b75119f149a67a667593587119cd6ec19926a198ef714bd49d859768d505d42c"
 
 GEM_NAME = "liquid"
 
