@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "abab32ae1660426637c77159569a14db"
-SRC_URI[sha256sum] = "969daf0e4fb559cb7f7156404a9e57bb0653c2928b674c6491832a5da09bb48c"
+SRC_URI[md5sum] = "96e98aec6a75091a69d25e33adc6bdd8"
+SRC_URI[sha256sum] = "8df6e6f4252a0dcd594f6e000f2123936ab046d4b4626543348b573cb41002a6"
 
 GEM_NAME = "aws-sdk-redshift"
 
