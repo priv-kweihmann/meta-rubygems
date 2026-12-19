@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "0f39ac18fbc3773df213067274c10d81"
-SRC_URI[sha256sum] = "bd14fbf78068b14513d16df602be18fd73473cdbe763b8c580221a03e81e9b0c"
+SRC_URI[md5sum] = "5e9f04369633c48c1b4a307cd2e33074"
+SRC_URI[sha256sum] = "f4d7f6442237f0347da58aa2f81700797a561f97c57858626c5bafc652ef6da8"
 
 GEM_NAME = "aws-sdk-apigatewayv2"
 
