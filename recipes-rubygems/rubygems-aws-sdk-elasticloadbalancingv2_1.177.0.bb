@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "da2f13126984b530cf55bf574d0413f5"
-SRC_URI[sha256sum] = "5dc2807963e0ccdec261891e7068f9c0c11bcd60e5be312786ab106c6119b6f0"
+SRC_URI[md5sum] = "c3e72ef1abbef3b92cf2b3b24668448c"
+SRC_URI[sha256sum] = "bf7ebd5bc23fd5f5d4908a36f70688b052b3abba1030f12fc65559ba785a6f08"
 
 GEM_NAME = "aws-sdk-elasticloadbalancingv2"
 
