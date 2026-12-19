@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "28a9947ce1a29bb09154dfba5559b4c1"
-SRC_URI[sha256sum] = "0896391e9fc7a259bfe02abbb1a026b3e142e2f464e10255261d50a0eda18e3e"
+SRC_URI[md5sum] = "b04ef56218c00332af950a1882721d85"
+SRC_URI[sha256sum] = "21977b474571c697bbefae8053f8346013bcbf4e777b33d8a725a7dd6732b86d"
 
 GEM_NAME = "hashie"
 
