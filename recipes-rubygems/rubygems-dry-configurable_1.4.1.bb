@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "9a2b3ccc909da6f3f57bb3ff21518d1f"
-SRC_URI[sha256sum] = "e35d1b5f3c081753ef361f564919db79000f32cfa6f20ee3a3ba5921b41b73ce"
+SRC_URI[md5sum] = "860832ccfffde81c6ddede40abb0e0f3"
+SRC_URI[sha256sum] = "c33edcf23b471ae4281f41e4ac62eefd5d1146e86b985b25eb32b9d86488409e"
 
 GEM_NAME = "dry-configurable"
 
