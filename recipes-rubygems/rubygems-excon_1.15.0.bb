@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "ca86ef1d9d651257fc579fd0fc8529b6"
-SRC_URI[sha256sum] = "2f0d99765043659672290d677a1c6fa389599c9e702dd325f44cd8baef7e68b7"
+SRC_URI[md5sum] = "cd9a89ad06ccb5c8ed72424aa2a74127"
+SRC_URI[sha256sum] = "1d77652cec8f6af22341eaed6745f80dd7dfccaae491b85f2bc7f33d246080af"
 
 GEM_NAME = "excon"
 
