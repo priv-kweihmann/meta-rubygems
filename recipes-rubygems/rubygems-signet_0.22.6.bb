@@ -17,8 +17,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "b235399388f290661980de72873245a8"
-SRC_URI[sha256sum] = "67ca7eb706eb8cbeeed194c0b37e50ed965adfc1b0f25cdb355474ff9399f99b"
+SRC_URI[md5sum] = "c9385efc55c05488a88bc601f1887da1"
+SRC_URI[sha256sum] = "7cb7dec9f3f66bd409483cea3fe1dd46def42b19425c8bee0eb73cec72fddcc9"
 
 GEM_NAME = "signet"
 

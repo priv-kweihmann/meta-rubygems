@@ -22,8 +22,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "b1993c0de0ca70a510de12f75304e4a5"
-SRC_URI[sha256sum] = "1b1b95b90cd8c24a0842734a01001573effb44e790707a40bf87f66ef9d9589d"
+SRC_URI[md5sum] = "390a388237f0fc85439a3735d9a62185"
+SRC_URI[sha256sum] = "e9bb25a81ec8142ffeb7dc68300e90e66bf1b247dee8f75eb37aae10d971056b"
 
 GEM_NAME = "google-apis-core"
 
