@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "059ecee8def501270f9501ecbf837451"
-SRC_URI[sha256sum] = "83d523b1450d0a07c44936ee841793b15431ec275485738942c2943a97d53b65"
+SRC_URI[md5sum] = "c47b38a9aa7600dbe3223e131ea1273f"
+SRC_URI[sha256sum] = "0ccdb36e52bfbda8cd3c031822523980f7c7fc91d1afed14619b796e396c2075"
 
 GEM_NAME = "aws-sdk-firehose"
 
