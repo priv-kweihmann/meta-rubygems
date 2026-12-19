@@ -6,13 +6,15 @@ HOMEPAGE = "https://github.com/toland/patron"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=0d7a84af80205b598ee5f47cab7eabb3"
 
-EXTRA_DEPENDS:append = " curl"
+EXTRA_DEPENDS:append = " \
+    curl \
+"
 EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "7c1bdf33e6bd517dbda1aaab5caf88d3"
-SRC_URI[sha256sum] = "f4b69427c068349ca9607b83c08085fb0b7bd33a6269cf271c0e6c1ecbe8a91b"
+SRC_URI[md5sum] = "1ba28b422abcf6665b291cbc80f3b0d3"
+SRC_URI[sha256sum] = "32d9803ec4ece44ea5a91699d6f048b74b5261eb2f95e77fab144bd794a7bf36"
 
 GEM_NAME = "patron"
 
