@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "9f1919a71befbda9e054f8fbadbf5997"
-SRC_URI[sha256sum] = "5d79d4c7caa85c1019c9fe5220af78b1aceb36a18d2048da74176e421827da1e"
+SRC_URI[md5sum] = "0d770d2a31ac89350d073e0f8fc8833e"
+SRC_URI[sha256sum] = "b5fc008c3d16ff07bb5dfec5e2ea955e4eb3c5307c80c56c9b4b06121b239b44"
 
 GEM_NAME = "google-apis-discovery_v1"
 
