@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "7744b02f70123377d01a9cfd2b8dede9"
-SRC_URI[sha256sum] = "d3933ee516686f7923b2d70aca030e6ad36e753bb807630a95f4b794b0ab1b21"
+SRC_URI[md5sum] = "861d3bac9d4d218fffb9ed0eb555d26d"
+SRC_URI[sha256sum] = "f6ce6f482aedf245e21503ccbcdb8abd003f8a2bc858786020b36810ffb45ec3"
 
 GEM_NAME = "aws-sdk-databasemigrationservice"
 
