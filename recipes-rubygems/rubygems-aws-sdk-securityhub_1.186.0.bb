@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "775021518776a6d55056e0018ed1a337"
-SRC_URI[sha256sum] = "ffef3f6e3c3d0fbbb2a1127e7e6d9f10f642b938679d01fb3b183a99caade428"
+SRC_URI[md5sum] = "f447ec3ce3420c0e1bffe747862fe216"
+SRC_URI[sha256sum] = "e03f9abad7830fb3c15c978ef44ca1a677bd97ef163602d64df1c6c778c343b4"
 
 GEM_NAME = "aws-sdk-securityhub"
 
