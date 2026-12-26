@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "0df69f9595561d8ab87c4f7f83b7dc15"
-SRC_URI[sha256sum] = "68b6c46d23bff32c2e08d11cdbf31b9aecf7b36a773d825828729fc402c6610e"
+SRC_URI[md5sum] = "25484c7405403a07687d69dd2c1a4bda"
+SRC_URI[sha256sum] = "6b8767166fee09e9f300b4a0aa70a49239d6ce75012b969850e1cab1b3cd8dc3"
 
 GEM_NAME = "aws-sdk-codepipeline"
 
