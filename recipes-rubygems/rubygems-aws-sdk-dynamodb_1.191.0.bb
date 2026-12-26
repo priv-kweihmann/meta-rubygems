@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "5b622a3f4c2905d5e0f5e18fd93c8d34"
-SRC_URI[sha256sum] = "89cdc488371f0ff9542a7b87155c4594eed6bdaa6e90f0afb9b2f71d2bad7d6f"
+SRC_URI[md5sum] = "598dc499aba2c25de5820974ff35b0cd"
+SRC_URI[sha256sum] = "bc0a395496061301b923acf42dce8e7ec0d16e8a2c9c252fd8e52fea158ecd53"
 
 GEM_NAME = "aws-sdk-dynamodb"
 
