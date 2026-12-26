@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "049c9189c342a33b75bf5228a071dbba"
-SRC_URI[sha256sum] = "a293ddd3717ec70041d1a74d4e267d53e48a27ed987150601a23d64579619381"
+SRC_URI[md5sum] = "c40f07d83d87e59e0f66c48674bfd94d"
+SRC_URI[sha256sum] = "059b7c303ac6bb9b4f6a456e8536c1cd18f56709c5c0d0c4f7856b364ff532e2"
 
 GEM_NAME = "aws-sdk-cloudformation"
 
