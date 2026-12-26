@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "86d7dc94915a6b6310f728a82316dfcb"
-SRC_URI[sha256sum] = "084bef49128e260f1dc7d0b73aa0ce54e5315b21247142a55394309fc2e96643"
+SRC_URI[md5sum] = "c2e68a68a1b6b5b4ef4643a05ca0ed90"
+SRC_URI[sha256sum] = "a1cc0ed80d5eaebd3c228bd66c3a5e5a50b9c42a3ec721a6baa9013b19e33271"
 
 GEM_NAME = "aws-sdk-kinesis"
 
