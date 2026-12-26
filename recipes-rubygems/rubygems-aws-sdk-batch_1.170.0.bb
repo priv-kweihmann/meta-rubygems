@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "c99c7ab3ac76525e6f0fe527ff20c63e"
-SRC_URI[sha256sum] = "0451ac50c51bbf6a704632f6ceaaf1d21512284678a24ca29aac4d5651e2c9f7"
+SRC_URI[md5sum] = "206b0e1ec4c914336af10e8c04ea1464"
+SRC_URI[sha256sum] = "f8931d2c33f7286fc6e27a515c44550508fa42ac6dc38921da0149347977a70e"
 
 GEM_NAME = "aws-sdk-batch"
 
