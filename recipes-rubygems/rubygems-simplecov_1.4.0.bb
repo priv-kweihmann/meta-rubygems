@@ -9,15 +9,23 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=52dad7570cca15719f73693673f6f53a"
 EXTRA_DEPENDS:append = " "
 EXTRA_RDEPENDS:append = " "
 
+DEPENDS:class-native += "\
+    rubygems-prism-native \
+"
+
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "51fca3b7144967091483dc4045018441"
-SRC_URI[sha256sum] = "2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85"
+SRC_URI[md5sum] = "43a436fa844ad0039b8fddb20ece7efe"
+SRC_URI[sha256sum] = "117ba07643c5f3a26faa127ef622740c0f07c07c11c132d53fc9c26512376bf4"
 
 GEM_NAME = "simplecov"
 
 inherit rubygems
 inherit rubygentest
 inherit pkgconfig
+
+RDEPENDS:${PN}:class-target += "\
+    rubygems-prism \
+"
 
 BBCLASSEXTEND = "native"
