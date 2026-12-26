@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "bd3162498ea91ce47cbb400fcccfce55"
-SRC_URI[sha256sum] = "d46d955ad002357eb9bc3a740a2390d8f98c3c0e36daa6673bb51442889c02bf"
+SRC_URI[md5sum] = "61385766a1546a894e87c32b0aeef1c5"
+SRC_URI[sha256sum] = "70778e7d05e8faf85a5158eaa0982b7979f50b152ea7be063c69c3d650d28cc0"
 
 GEM_NAME = "aws-sdk-kafka"
 
