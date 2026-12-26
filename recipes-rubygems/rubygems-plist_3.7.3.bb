@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "c00d30ce577e4685cd065a2eb8512f4b"
-SRC_URI[sha256sum] = "d37a4527cc1116064393df4b40e1dbbc94c65fa9ca2eec52edf9a13616718a42"
+SRC_URI[md5sum] = "f23d6f65181597f87479c89579bbb4ef"
+SRC_URI[sha256sum] = "97b60da3572a281d3247b615648a5a05d6b143ec5c90b33bce54fb0aa283606f"
 
 GEM_NAME = "plist"
 
