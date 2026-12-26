@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "ac1646961b85aee10ce997237d37125e"
-SRC_URI[sha256sum] = "af1039221654bbd35544b489330f508b253bbf4621c17a5c12c733927339b930"
+SRC_URI[md5sum] = "c06109e00a4c153e081071890e3ed8a5"
+SRC_URI[sha256sum] = "fe4d2562e7c20a3c70f00986e1fe312539a888b399db7f5873aca0f0419bbdcd"
 
 GEM_NAME = "aws-sdk-costandusagereportservice"
 
