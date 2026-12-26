@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "ca37bfebc64a8faaa1ee95bee01dc157"
-SRC_URI[sha256sum] = "f7cad4db2219cac8c45a5125193b00a9ecc01202b434b646079661f30a438617"
+SRC_URI[md5sum] = "9b7906f201bf5633bf1914e17fdbeb0a"
+SRC_URI[sha256sum] = "4b17221e8c2e17714389261657d0638f8caed497db7326049462ebd73d13f46d"
 
 GEM_NAME = "net-ssh"
 
