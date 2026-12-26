@@ -13,8 +13,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "1ba28b422abcf6665b291cbc80f3b0d3"
-SRC_URI[sha256sum] = "32d9803ec4ece44ea5a91699d6f048b74b5261eb2f95e77fab144bd794a7bf36"
+SRC_URI[md5sum] = "e4d0c818cba1447fa8d31e1c1ce9a47b"
+SRC_URI[sha256sum] = "96057ca927367f8a57ed47fd77e5ff399bb4ce664290152a9d148f7bf8aa50a4"
 
 GEM_NAME = "patron"
 
