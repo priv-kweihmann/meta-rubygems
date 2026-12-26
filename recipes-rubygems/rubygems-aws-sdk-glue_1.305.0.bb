@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "27b3835e96691541d1a5066206dd1fed"
-SRC_URI[sha256sum] = "58ec3980254e62bd40cc1fa4df2356c67eddb534e834a25761d1c927d6167949"
+SRC_URI[md5sum] = "cac251de453efe6bdc134b09e3d4413c"
+SRC_URI[sha256sum] = "ee7e61ff9f81f6236b78fa81a8ea47b34c5e7f2fa125b23cd77b6cdd83d5709c"
 
 GEM_NAME = "aws-sdk-glue"
 
