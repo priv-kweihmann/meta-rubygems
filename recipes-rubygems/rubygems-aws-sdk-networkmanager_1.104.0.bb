@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "3fb58c81b3fa04be390b024130ae5070"
-SRC_URI[sha256sum] = "a1fce8d849a2bb9116bc028737b87103003daa1b82859598a20865f9a0eff03f"
+SRC_URI[md5sum] = "59ac12539502bbd53ac207e3470b0b2f"
+SRC_URI[sha256sum] = "02951f01f51d5717f69cc0f1dab0d58ee51568a928c6732741cc204274455dbe"
 
 GEM_NAME = "aws-sdk-networkmanager"
 
