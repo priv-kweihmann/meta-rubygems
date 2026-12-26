@@ -23,8 +23,8 @@ GEM_INSTALL_FLAGS:append = " \
     --platform=ruby \
 "
 
-SRC_URI[md5sum] = "a3dc6e614d2870788a91f1c4c64ea4d4"
-SRC_URI[sha256sum] = "f1ea68cd3287f8a49f39a088ac9e4bd0ef4e7f394c3d4a60dd4c7e44b0566964"
+SRC_URI[md5sum] = "aa181a261f034a7be9b0085043680802"
+SRC_URI[sha256sum] = "2f573986b198efd55373261934ca2e0c13e2eae8703d6e751bd13b3f531f6047"
 
 GEM_NAME = "sqlite3"
 
