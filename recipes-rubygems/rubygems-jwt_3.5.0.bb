@@ -15,8 +15,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "334e9ab317fc8ee74c05b7be2b9ad368"
-SRC_URI[sha256sum] = "e1a3211c224b2b7927c5ef8c7324721b03c45681fdbeb9fd0ce37543b777ab66"
+SRC_URI[md5sum] = "af37172a37e116575d1c170c4ef0f478"
+SRC_URI[sha256sum] = "ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef"
 
 GEM_NAME = "jwt"
 
