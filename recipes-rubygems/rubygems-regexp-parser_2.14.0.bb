@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "714c85c347f3d053ae50a480b5b60ae7"
-SRC_URI[sha256sum] = "1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b"
+SRC_URI[md5sum] = "b58466f31bfe80c27d4f756481adba17"
+SRC_URI[sha256sum] = "60e5a6d8b164c8d679f4526682ebcba51d6c8e2cd0f372d2999885d46704c476"
 
 GEM_NAME = "regexp_parser"
 
