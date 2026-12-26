@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "fb31750fd326d15abca62ed567d501f0"
-SRC_URI[sha256sum] = "d7d8f5a3d7f044fcd29a61b41f58aa44ab127ab357e572dace54ea4ea6a2f1c3"
+SRC_URI[md5sum] = "026e7537b489e97cb9fc99e38c7718c6"
+SRC_URI[sha256sum] = "d4e863c92245fb618c827666370245240f489ef56176de6b824c25134b75e373"
 
 GEM_NAME = "yajl-ruby"
 
