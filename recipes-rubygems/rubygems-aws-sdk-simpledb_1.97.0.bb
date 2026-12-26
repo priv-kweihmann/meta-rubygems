@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "2de49a5772daefeb5aaf1d627eda4c7c"
-SRC_URI[sha256sum] = "97909089b186c3294a20ecb609b976df41e0a4c239f44a15985bdcf5a2d5d6e8"
+SRC_URI[md5sum] = "539051a1694fb0ca4f38c48c779cea9e"
+SRC_URI[sha256sum] = "69953fb86be5a14b6f2c12571b058a1bf6a7d71aa159073357c7db720bea7cd5"
 
 GEM_NAME = "aws-sdk-simpledb"
 
