@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "325cb82affe8c4ab5ac45d842f054aa5"
-SRC_URI[sha256sum] = "db576666084ac004b571494d878f4df92f9a028a166f68414a6590b5c095ef81"
+SRC_URI[md5sum] = "3b6f05224f54ba9a30611ece8fba6983"
+SRC_URI[sha256sum] = "aa62c365e4c5632f326c2a1a0d9230c50b3b0bbd8edc75dabe27e6a5ce345fc7"
 
 GEM_NAME = "aws-sdk-cloudwatchlogs"
 
