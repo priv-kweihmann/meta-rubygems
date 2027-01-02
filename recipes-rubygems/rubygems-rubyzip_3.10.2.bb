@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "4f838d400cd89d049c83210dd4f26ebb"
-SRC_URI[sha256sum] = "e5087dd0f4604ae37a55b09b6f9fdc88b276e7c8fe057137591693da5639bf90"
+SRC_URI[md5sum] = "2c5a2521136cdeaa166e138b8a2ed97e"
+SRC_URI[sha256sum] = "eb58572c96de851ed55f0b05eb2176b2102c1719eaab363e123f1634132b72b8"
 
 GEM_NAME = "rubyzip"
 
