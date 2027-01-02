@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "2c7e800dbd1e614f79befd0926ae2697"
-SRC_URI[sha256sum] = "bbb3e2fb8d55843186a9970c653531ab75d9b05fad208b06c4702647a22741f4"
+SRC_URI[md5sum] = "8ca11e604c482ab90232b08adcc3434a"
+SRC_URI[sha256sum] = "cf340cc359d6986b989c6ce03a8a2753d359fdcd28f699988a6ae7f3e37bb5a5"
 
 GEM_NAME = "aws-sdk-autoscaling"
 
