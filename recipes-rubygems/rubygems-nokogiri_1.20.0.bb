@@ -24,8 +24,8 @@ GEM_INSTALL_FLAGS:append = " \
     --use-system-libraries \
 "
 
-SRC_URI[md5sum] = "238a2fac577a3ad5461f2d897e72699f"
-SRC_URI[sha256sum] = "b0ad8493e2cadfa57aa0491661e163290e1620666d696b3ef046e1cf8e9c3f00"
+SRC_URI[md5sum] = "c8efe202edeceedd5fd56334699567e2"
+SRC_URI[sha256sum] = "7bf9df9f77579df2bb055b9dbf047ab1cdf3a5bc5e4d344f88c0b525959aea9e"
 
 GEM_NAME = "nokogiri"
 
