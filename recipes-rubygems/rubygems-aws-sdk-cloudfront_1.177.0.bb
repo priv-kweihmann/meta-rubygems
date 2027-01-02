@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "9fe94b8afa12b10bd32f00cba4847ab6"
-SRC_URI[sha256sum] = "12a2ebbb5f21bda70bb62826e75bb3c483ff1fba1f8be9c302f33ebd8c7880f0"
+SRC_URI[md5sum] = "5c3c63443e3ef0047d56819c7d1b2e19"
+SRC_URI[sha256sum] = "dc3e25af9e4e4a8103ee52f96a9070eb64bdabef2aa4d8fbf0d9f05aad1888b8"
 
 GEM_NAME = "aws-sdk-cloudfront"
 
