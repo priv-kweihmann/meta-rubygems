@@ -19,8 +19,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "6986259f491b3cb7c34483622827188b"
-SRC_URI[sha256sum] = "e3773b3ab913d43300e394a1b58005f63d9e558328cb117c79391fbebfb89528"
+SRC_URI[md5sum] = "ba2b6be454546d569cbc618784d36dbd"
+SRC_URI[sha256sum] = "67603b690dd5f55f83841dcfcb1709dfc42a32a8c3b830ee2bb20bdd786a3c4e"
 
 GEM_NAME = "specinfra"
 
