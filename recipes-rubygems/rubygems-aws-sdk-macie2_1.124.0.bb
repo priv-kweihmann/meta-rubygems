@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "0ecbd41364b1f71b3ea0c2148479e6ed"
-SRC_URI[sha256sum] = "8a4bdd482c0c2e8b6285fd352c7be5c8253792a91494e487b1824d4071126a7e"
+SRC_URI[md5sum] = "d07c2fdcf6ff150019cca599d86ee38b"
+SRC_URI[sha256sum] = "a95e9bdb7cbab907a0837d914a7aed488751403900bac4201918ce6711a83019"
 
 GEM_NAME = "aws-sdk-macie2"
 
