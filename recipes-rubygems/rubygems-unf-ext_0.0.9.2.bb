@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "6fa2cf303e3953567c3d0176557af6db"
-SRC_URI[sha256sum] = "926114a858934126c6bbfd3254347dadb5dae354711869368c0f75e3765fc6e9"
+SRC_URI[md5sum] = "8f489cabf0f298f81bdaa9d76f515320"
+SRC_URI[sha256sum] = "6ab94a97d20976b79558cd9c4792c777565a3779d97c3bba9c90bf8e163588d7"
 
 GEM_NAME = "unf_ext"
 
@@ -20,7 +20,6 @@ inherit rubygems
 inherit rubygentest
 inherit pkgconfig
 
-# The vendored library is causing some rpath issues
 INSANE_SKIP:${PN} += "rpaths"
 
 BBCLASSEXTEND = "native"
