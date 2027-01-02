@@ -10,13 +10,14 @@ EXTRA_DEPENDS:append = " "
 EXTRA_RDEPENDS:append = " "
 
 DEPENDS:class-native += "\
+    rubygems-faraday-native \
     rubygems-patron-native \
 "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "280c6fb974bb330e3bc446b946206530"
-SRC_URI[sha256sum] = "cd4b77d48e3c638ce25c22b6affe2714cf13af99bfa8348c1c7f6733fc5f2086"
+SRC_URI[md5sum] = "5bbc614adcaf95151a390df68db35443"
+SRC_URI[sha256sum] = "164c2002fa8fe962521dd4f590371bf055dce76cefd9804c724135bc8aa01a90"
 
 GEM_NAME = "faraday-patron"
 
@@ -25,6 +26,7 @@ inherit rubygentest
 inherit pkgconfig
 
 RDEPENDS:${PN}:class-target += "\
+    rubygems-faraday \
     rubygems-patron \
 "
 
