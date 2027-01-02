@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "6a2709ebfbb883c0cb7defe4ada3f957"
-SRC_URI[sha256sum] = "09d8846844dfd0ba2f166fb5e09b3665a7d9048c96971e1ce3c0f5959d1bfa94"
+SRC_URI[md5sum] = "12d85f7dd19ce36eb39e9724f417a7c8"
+SRC_URI[sha256sum] = "204e13d7165c323ffdf34427c9bdc46ff645c3901a7b1d3093353d77b8b3538c"
 
 GEM_NAME = "mime-types-data"
 
