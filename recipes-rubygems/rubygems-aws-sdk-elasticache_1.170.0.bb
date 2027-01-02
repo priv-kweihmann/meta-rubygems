@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "743a4f73fc3454f8fb0567aa6a72f967"
-SRC_URI[sha256sum] = "2a5814730fe890b259ddcf5b0992e5dc2c2abaa096b36dada97610f2ce3ecc53"
+SRC_URI[md5sum] = "3f661a911d4d1c9d9fc423461e2e014d"
+SRC_URI[sha256sum] = "48eb4d6391c4e9fe5863c37c9af20da0233010f431f460eb85f943015af7fb02"
 
 GEM_NAME = "aws-sdk-elasticache"
 
