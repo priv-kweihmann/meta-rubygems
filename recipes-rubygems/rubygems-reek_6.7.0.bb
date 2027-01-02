@@ -14,15 +14,15 @@ EXTRA_RDEPENDS:append = " "
 DEPENDS:class-native += "\
     rubygems-dry-schema-native \
     rubygems-logger-native \
-    rubygems-parser-native \
     rubygems-rainbow-native \
     rubygems-rexml-native \
+    rubygems-rubocop-ast-native \
 "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "1c6207eb39566e57d1219a7de49bf6b4"
-SRC_URI[sha256sum] = "5e55592c98adc7d4f6815d69e8783b6eab00797d3fdcbd0327c876ec3893c2fd"
+SRC_URI[md5sum] = "4a2b738a69f5f1187592264661c1db64"
+SRC_URI[sha256sum] = "16e9e339aae9b95c166a747683591bc7afcabe8e1724a77f4a775aa602b57f42"
 
 GEM_NAME = "reek"
 
@@ -33,9 +33,9 @@ inherit pkgconfig
 RDEPENDS:${PN}:class-target += "\
     rubygems-dry-schema \
     rubygems-logger \
-    rubygems-parser \
     rubygems-rainbow \
     rubygems-rexml \
+    rubygems-rubocop-ast \
 "
 
 BBCLASSEXTEND = "native"
