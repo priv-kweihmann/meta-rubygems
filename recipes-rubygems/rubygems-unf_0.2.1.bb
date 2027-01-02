@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "21979c875cced01a64b996b61290146c"
-SRC_URI[sha256sum] = "e6bcc2e101d80e3f9459753db747d5926aada1aaaf61e629e93359da9a5b04ab"
+SRC_URI[md5sum] = "9c6a87f280eae63e58ea1021a5be45e8"
+SRC_URI[sha256sum] = "dda9bd1eb5b2b2eaaff5bff0750bcd4fdbb5c33c2dcb4810fa512d6875e6dfff"
 
 GEM_NAME = "unf"
 
