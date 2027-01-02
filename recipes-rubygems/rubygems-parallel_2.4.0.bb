@@ -11,8 +11,8 @@ EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "625db593945a43b8ba82e6618c655173"
-SRC_URI[sha256sum] = "f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f"
+SRC_URI[md5sum] = "2ae9421a50158bdcc6040db2fd79e1f5"
+SRC_URI[sha256sum] = "50c46bd8e945ba20f51dc47e3ae0aae87f20b48125dd5752b6183a0e4d00f350"
 
 GEM_NAME = "parallel"
 
