@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "f948da081de3a7ddd1cae4966d16199e"
-SRC_URI[sha256sum] = "1bf8960df5dd4f03bb61982cf261c069898ff496a324316ddddb57cfcd7946e6"
+SRC_URI[md5sum] = "e927c16bcc71cca2315706c5d4a54299"
+SRC_URI[sha256sum] = "88e9f42d17bf9857a64832084dedc26d4096b307af4b8ae2b470df51297790ee"
 
 GEM_NAME = "aws-sdk-cloudhsm"
 
