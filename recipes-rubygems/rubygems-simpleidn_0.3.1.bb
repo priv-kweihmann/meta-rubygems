@@ -4,15 +4,15 @@ DESCRIPTION = "This gem allows easy conversion from punycode ACE strings to unic
 HOMEPAGE = "https://github.com/mmriis/simpleidn"
 
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENCE;md5=40b5340dd69188c312d188f6250e23f0"
+LIC_FILES_CHKSUM = "file://LICENCE;md5=125a8c5aa0f0043945e84c8bdbf84257"
 
 EXTRA_DEPENDS:append = " "
 EXTRA_RDEPENDS:append = " "
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "7dfff7f31931a76781cb1054bae8a46d"
-SRC_URI[sha256sum] = "12ca730bed2f3db04d11e9bfd1bca3e11fb37f55b21eb2e9793fb5814bf54d03"
+SRC_URI[md5sum] = "41fe664e6c054cff8e3be01572b51c18"
+SRC_URI[sha256sum] = "8d33fd01efad2db2dfbb14547bbe083d03aa73a0e7350d3076f325729548d2d8"
 
 GEM_NAME = "simpleidn"
 
