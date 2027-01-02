@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "371a3459c85d109f7a5036460df196d1"
-SRC_URI[sha256sum] = "331d7f5b188245dab6e3ed9f3ba6219ff6fd91b4e93bc94acf7d259412e9fe6e"
+SRC_URI[md5sum] = "0f69db8d4f4b697f2774b602a4089d16"
+SRC_URI[sha256sum] = "24b1091c770328f76cab51a345dd7effda0ea037e0a7b4a63aa02e31930eb434"
 
 GEM_NAME = "aws-sdk-elasticbeanstalk"
 
