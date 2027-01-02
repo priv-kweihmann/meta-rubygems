@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "921e6553793d2097f1222f583a8b1b4e"
-SRC_URI[sha256sum] = "cf97043dc3b69142666b801a78e34935a79f7f3cafe8eb9cf62d516ff50cdff5"
+SRC_URI[md5sum] = "aeb169d982b7fde28a531b7dd3f523fc"
+SRC_URI[sha256sum] = "dbc8ecc2c439636d37838929eb36672a2db09188984d86dc0ae9bb3d75a9cfb2"
 
 GEM_NAME = "aws-sdk-networkfirewall"
 
