@@ -16,8 +16,8 @@ DEPENDS:class-native += "\
 
 GEM_INSTALL_FLAGS:append = " "
 
-SRC_URI[md5sum] = "eb942b6e9dbcdc8f06c94e68ff3cbdbe"
-SRC_URI[sha256sum] = "5fe5bb273768a4a5ea2c0ac8e8e11c1e155ba0f7f296c1be077c683706c5aaed"
+SRC_URI[md5sum] = "0fbf89260a5fa0eacc5c36ecc6a0f4d4"
+SRC_URI[sha256sum] = "4d23bd7bef793ce88a3734ba75048cbee4f8af1aac22b161583872b304defc2a"
 
 GEM_NAME = "aws-sdk-amplify"
 
